@@ -1,5 +1,9 @@
 # Financial-Fraud-Detection-Dashboard-Power-BI
 
+<p align="center">
+  <img src="Fraud%20detection%20PowerBI%20banner.png" alt="Financial Fraud Detection Dashboard using Power BI" width="100%">
+</p>
+
 ## 📊 Project Overview
 
 This project focuses on analyzing financial transaction data and identifying patterns associated with fraudulent transactions using Microsoft Power BI.
