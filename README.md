@@ -297,9 +297,9 @@ The project can be further enhanced by:
 
 ---
 
-## 🖥️ Dashboard Preview
+## 📊 Dashboard Preview
 
-![Financial Fraud Detection Dashboard](Dashboard.png)
+[📄 View Financial Fraud Detection Dashboard](Financial%20Fraud%20Detection%20Dashboard%20PowerBI.pdf)
 
 ---
 
