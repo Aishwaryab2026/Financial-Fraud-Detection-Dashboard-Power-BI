@@ -31,7 +31,6 @@ The main objectives of this project are:
 ## 🛠️ Tools & Technologies Used
 
 - **Power BI** – Dashboard development and data visualization
-- **Power Query** – Data preparation and transformation
 - **Kaggle** – Dataset source
 - **Data Visualization** – Charts, KPI cards and interactive slicers
 
@@ -287,8 +286,6 @@ The project can be further enhanced by:
 ## 📚 Skills Demonstrated
 
 - Power BI
-- Power Query
-- Data Cleaning
 - Data Visualization
 - Dashboard Development
 - KPI Development
